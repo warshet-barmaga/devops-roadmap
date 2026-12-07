@@ -1,6 +1,15 @@
-# module-00-foundations
+# Module 0 — Foundations: Computer, Terminal & Application Foundations
 
-الدرس التمهيدي: إيه هو DevOps، وإيه اللي هتعمله في الكورس.
+**8 دروس**
 
-- الفيديو: على القناة تحت اسم "خريطة منهج DevOps".
-- اللاب: لسه بيتضاف.
+أساس كل اللي جاي: الكمبيوتر بيشتغل إزاي، والـ Terminal، والتطبيق من الكود لحد ما يشتغل.
+
+## اللي هتتعلمه
+- مكونات الكمبيوتر والـ OS والـ Process.
+- الـ Terminal كأداة شغل أساسية.
+- إيه اللي بيحصل من لحظة ما تكتب أمر لحد ما تشوف النتيجة.
+- يعني إيه تطبيق، وليه الـ DevOps موجود.
+
+## لينكات
+- القناة: https://www.youtube.com/@warshet_barmaga
+- اللابات: https://killercoda.com/warshet-barmaga
