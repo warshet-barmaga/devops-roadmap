@@ -1,12 +1,15 @@
-# module-01-linux
+# Module 1 — Linux
 
-Linux من جوه: الـ Terminal، الـ Filesystem، الأوامر الأساسية، المستخدمين والصلاحيات.
+**10 دروس**
+
+Linux من جوه: الـ Terminal، الـ Filesystem، المستخدمين والصلاحيات، والعمليات.
 
 ## اللي هتتعلمه
 - التنقل في الـ Filesystem وأوامر الملفات.
 - المستخدمين والجروبات وصلاحيات 755 و 644.
-- إدارة العمليات و الـ Services.
+- العمليات والـ Services و systemd.
+- الحزم والـ logs والـ disk.
 
-## الفيديوهات
-- Linux من الصفر: الدرس 1، الـ Terminal والـ Filesystem.
-- Linux من الصفر: الدرس 2، الـ Users والـ Groups والـ Permissions.
+## لينكات
+- القناة: https://www.youtube.com/@warshet_barmaga
+- اللابات: https://killercoda.com/warshet-barmaga
