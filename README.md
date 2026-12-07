@@ -21,7 +21,7 @@
 | [module-12-devsecops-gitops](module-12-devsecops-gitops) | DevSecOps & GitOps | 16 |
 | [module-13-portfolio](module-13-portfolio) | Portfolio | 5 |
 
-مجموع الدروس: 148 درس.
+مجموع الدروس: 146 درس.
 
 ## إزاي تستخدم الريبو
 
